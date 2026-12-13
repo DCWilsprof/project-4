@@ -1,3 +1,19 @@
+'about this project'-------
+
+inorder to properly run this project you must first
+
+1. install vite with - npm install --save-dev vite
+
+1a. nmp imstall is needed because without it you will be unable to open vite for this project.
+
+2.  install -- npm dayjs
+
+3.  run -- npm run build
+
+4.  in order to run the site through the terminal you must run -- npm run preview
+
+5.  for this project dayjs imports the date information for each animal card without it you wouldnt know when each animal came into the shelter. the size of the file npm run build creates is a zip around 5.00 kB big. The same effect of the dayjs could be recreated but it is much easier to imoprt something that already exists rather than making something new. I do feel that it was worth adding because it adds more personality to the site.
+
 # Assignment 4 — Loading Data with async and npm
 
 You will continue building the animal adoption app in this assignment, but instead of working with an array of local data, you will fetch the data from a json file. While fetching the data, your interface will display a "loading" message, and depending on the response, show the resulting list or an error message.
@@ -25,7 +41,7 @@ sure, use the provided version.
   same eight animals as before, with two new properties: `intakeDate`, the
   date the animal arrived at the shelter, and `breed`, which dogs have.
 - `.gitignore` tells Git which files and folders to leave out of your
-  repository. 
+  repository.
 
 **Do not change the animal data in `animals.json`.** The expected results below
 depend on it.
@@ -55,7 +71,7 @@ Open the VS Code terminal in the project folder and work through these steps.
    npm install --save-dev vite
    ```
 
-   The `--save-dev` flag instructs `package.json` to mark Vite as a `devDependency` rather than a `dependency`. This is because Vite is only needed for developing the app, not for running it once it's done. 
+   The `--save-dev` flag instructs `package.json` to mark Vite as a `devDependency` rather than a `dependency`. This is because Vite is only needed for developing the app, not for running it once it's done.
 
 3. In `package.json`, replace the `"scripts"` section with:
 
@@ -109,12 +125,11 @@ In `script.js`:
    array once the data arrives.
 
    The page now shows "There are no animals to show." and the count says
-0 of 0. At this point, there is no animal data to show.
+   0 of 0. At this point, there is no animal data to show.
 
 2. At the very bottom of the file, delete the two lines that display the
    animals when the page opens (`displayAnimals(animals);` and
    `updateCount();`). We'll replace these later.
-
 
 ### TODO 3: Load the animals with fetch
 
@@ -205,7 +220,7 @@ you'll use the [Day.js](https://day.js.org/) package.
 
    ```js
    dayjs(animal.intakeDate).format("MMM D, YYYY"); // "Aug 20, 2026"
-   dayjs().diff(animal.intakeDate, "day");         // days from then until today
+   dayjs().diff(animal.intakeDate, "day"); // days from then until today
    ```
 
    `dayjs()` with no arguments means "the time/date right now."
@@ -239,28 +254,28 @@ Add content to the top of this `README.md` file, above the title, titled
 Use these to check your work after TODO 3. All of them assume you have not
 adopted or returned anything since the last refresh.
 
-| Filter | Sort | Cards shown, in order |
-| --- | --- | --- |
-| All | Original order | Luna, Biscuit, Pepper, Moose, Charly, Bill, Chompers, Beowulf |
-| All | Name | Beowulf, Bill, Biscuit, Charly, Chompers, Luna, Moose, Pepper |
-| Available | Original order | Luna, Moose, Charly, Chompers |
-| Available | Age | Chompers, Luna, Charly, Moose |
-| Adopted | Age | Bill, Pepper, Biscuit, Beowulf |
+| Filter    | Sort           | Cards shown, in order                                         |
+| --------- | -------------- | ------------------------------------------------------------- |
+| All       | Original order | Luna, Biscuit, Pepper, Moose, Charly, Bill, Chompers, Beowulf |
+| All       | Name           | Beowulf, Bill, Biscuit, Charly, Chompers, Luna, Moose, Pepper |
+| Available | Original order | Luna, Moose, Charly, Chompers                                 |
+| Available | Age            | Chompers, Luna, Charly, Moose                                 |
+| Adopted   | Age            | Bill, Pepper, Biscuit, Beowulf                                |
 
 The count starts at **4 of 8 animals are available for adoption.**
 
 Arrival dates after TODO 4:
 
-| Animal | Arrived |
-| --- | --- |
-| Luna | Aug 20, 2026 |
-| Biscuit | Jun 2, 2026 |
-| Pepper | Jul 15, 2026 |
-| Moose | Sep 10, 2026 |
-| Charly | Sep 28, 2026 |
-| Bill | Aug 3, 2026 |
-| Chompers | Oct 1, 2026 |
-| Beowulf | May 11, 2026 |
+| Animal   | Arrived      |
+| -------- | ------------ |
+| Luna     | Aug 20, 2026 |
+| Biscuit  | Jun 2, 2026  |
+| Pepper   | Jul 15, 2026 |
+| Moose    | Sep 10, 2026 |
+| Charly   | Sep 28, 2026 |
+| Bill     | Aug 3, 2026  |
+| Chompers | Oct 1, 2026  |
+| Beowulf  | May 11, 2026 |
 
 ---
 
@@ -280,7 +295,7 @@ Extra credit features from Assignment 3 don't count again.
 1. **Dog photos.** The [Dog CEO API](https://dog.ceo/dog-api/) returns a random
    photo of a breed from `https://dog.ceo/api/breed/BREED/images/random`. After
    the animals load, request a photo for every dog that has a `breed`, store
-   each photo URL on its animal, and show it on the card.  Photos must not change when the user filters, sorts, or
+   each photo URL on its animal, and show it on the card. Photos must not change when the user filters, sorts, or
    adopts. If a photo request fails, the card still appears without a photo.
 2. **Try again.** Add a **Try again** button to the error message that loads
    the animals again without refreshing the page.
