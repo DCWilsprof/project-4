@@ -1,4 +1,4 @@
-'about this project'-------
+'About this project'-------
 
 inorder to properly run this project you must first
 
